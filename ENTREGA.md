@@ -7,3 +7,6 @@ Implementado adicionalmente: logotipo WebP en encabezado, portada y pie de pági
 Pendiente: redes oficiales, validar servicios y contenido empresarial, aviso de privacidad, términos, Google Sheets, WhatsApp, dominio definitivo, pruebas y medición. El formulario permanece deshabilitado. No afirmar posicionamiento garantizado.
 
 Entregable final: RECOMENDACIONES PARA USO DE LA PAGINA.PDF, con funciones verificadas, beneficios, instrucciones y mantenimiento.
+
+
+Dominio definitivo confirmado: romedconsultores.com (DNS y SSL pendientes de verificar). Contacto confirmado: consultoresromed@gmail.com y WhatsApp +528701714048. Aviso de privacidad preliminar creado y enlazado; pendiente identidad legal, domicilio y confirmación de tratamiento y transferencias. Formulario permanece deshabilitado.
