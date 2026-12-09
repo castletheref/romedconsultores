@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://romedconsultores.netlify.app/sitemap.xml
