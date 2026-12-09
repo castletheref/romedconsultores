@@ -10,3 +10,6 @@ Entregable final: RECOMENDACIONES PARA USO DE LA PAGINA.PDF, con funciones verif
 
 
 Dominio definitivo confirmado: romedconsultores.com (DNS y SSL pendientes de verificar). Contacto confirmado: consultoresromed@gmail.com y WhatsApp +528701714048. Aviso de privacidad preliminar creado y enlazado; pendiente identidad legal, domicilio y confirmación de tratamiento y transferencias. Formulario permanece deshabilitado.
+
+
+Revisión cliente: siete servicios, CTA secundario eliminado, bolsa de trabajo incorporada con WhatsApp general provisional, selector actualizado, responsable y domicilio incorporados al aviso. Pendiente confirmar número directo de encargada, condiciones comerciales y transferencias de datos. Deploy preview PR #1 pendiente de verificar.
