@@ -15,3 +15,5 @@ Dominio definitivo confirmado: romedconsultores.com (DNS y SSL pendientes de ver
 Revisión cliente: siete servicios, CTA secundario eliminado, bolsa de trabajo incorporada con WhatsApp general provisional, selector actualizado, responsable y domicilio incorporados al aviso. Pendiente confirmar número directo de encargada, condiciones comerciales y transferencias de datos. Deploy preview PR #1 pendiente de verificar.
 
 Facebook oficial confirmado por cliente: https://www.facebook.com/profile.php?id=61577365421071&locale=es_LA. Se elimina sección de redes y se incorpora icono accesible en footer.
+
+Servicios: siete tarjetas desplegables con details/summary nativos, cerradas inicialmente, navegación por teclado y agrupación de apertura exclusiva en navegadores compatibles. Pendiente validación visual en Netlify.
